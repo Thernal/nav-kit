@@ -27,8 +27,9 @@ androidx-activity = "1.13.0"
 # JetBrains port of navigation3-ui. They are released in lockstep, hence one version.
 navigation3 = "1.1.1"
 # The JetBrains lifecycle line the Navigation3 ViewModel decorator is published from; it moves
-# independently of navigation3 itself.
-lifecycle = "2.10.0"
+# independently of navigation3 itself. 2.11 is the first with the decorator in common code for
+# android, iOS and the desktop together (2.10 kept it per platform, so a jvm target broke commonMain).
+lifecycle = "2.11.0"
 # The AndroidX lifecycle line navigation3-runtime itself depends on.
 androidx-lifecycle = "2.11.0"
 # The predictive-back event layer Navigation3 is built on; `NavigationBackHandler` comes from here.
@@ -114,6 +115,7 @@ kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 
 # Conventions (build-logic)
 navkit-kmp-library = { id = "io.thernal.navkit.kmp.library" }
+navkit-kmp-desktop = { id = "io.thernal.navkit.kmp.desktop" }
 navkit-compose = { id = "io.thernal.navkit.compose" }
 navkit-injection = { id = "io.thernal.navkit.injection" }
 navkit-android-application = { id = "io.thernal.navkit.android.application" }
