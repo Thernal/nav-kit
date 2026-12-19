@@ -27,6 +27,10 @@ gradlePlugin {
             id = "io.thernal.navkit.kmp.library"
             implementationClass = "io.thernal.navkit.buildlogic.KmpLibraryConventionPlugin"
         }
+        register("kmpDesktop") {
+            id = "io.thernal.navkit.kmp.desktop"
+            implementationClass = "io.thernal.navkit.buildlogic.KmpDesktopConventionPlugin"
+        }
         register("compose") {
             id = "io.thernal.navkit.compose"
             implementationClass = "io.thernal.navkit.buildlogic.ComposeConventionPlugin"
