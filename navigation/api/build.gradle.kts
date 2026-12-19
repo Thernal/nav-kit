@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.navkit.compose)
+    alias(libs.plugins.navkit.kmp.desktop)
 }
 
 kotlin {
